@@ -1,0 +1,2 @@
+# typowebsite
+GitHub Pages
